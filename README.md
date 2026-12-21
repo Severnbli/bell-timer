@@ -13,6 +13,8 @@ needed.
 - **Updates**: the app checks GitHub for new app and firmware versions and
   installs firmware over Wi-Fi. The schedule and all settings stay.
 
+![Bell timer app with the current lesson, calendar and lesson pack editor](docs/promo.png)
+
 ## Contents
 
 - [Parts](#parts)
